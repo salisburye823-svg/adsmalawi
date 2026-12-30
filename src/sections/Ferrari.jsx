@@ -211,8 +211,8 @@ const css = `
 .fe-b.in{transition-delay:.45s}
 .fe-scene h1{margin:0;font-weight:300;font-size:clamp(44px,7vw,92px);line-height:.98;letter-spacing:-.025em;text-transform:uppercase}
 .fe-a h1 em{font-style:italic;font-weight:300;display:inline-block;padding-left:.35em}
-.fe-p{margin:3.2vh 0 3vh;max-width:430px;font-size:18px;line-height:1.6;color:rgba(255,255,255,.78)}
-.fe-btn{display:inline-flex;align-items:center;gap:14px;border:0;background:#fff;color:#111;padding:13px 20px;font-size:18px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.fe-p{margin:3.2vh 0 3vh;max-width:530px;font-size:14px;line-height:1.6;color:rgba(255,255,255,.78)}
+.fe-btn{display:inline-flex;align-items:center;gap:14px;border:0;background:#fff;color:#111;padding:5px 20px;font-size:18px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 .fe-line{display:inline-block;width:42px;height:1px;background:#fff;position:absolute;margin-left:130px;opacity:.7}
 .fe-btn:focus-visible,.fe-play:focus-visible,.fe-brands button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 

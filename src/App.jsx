@@ -8,10 +8,7 @@ export default function App() {
   return (
     <main>
     
-     <Ferrari />
-      
-      <Dentist />
-      <Axtra />
+   
       <Primal />
       
     

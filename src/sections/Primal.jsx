@@ -1,22 +1,13 @@
 import { useEffect, useRef, useState } from "react";
+                              
+const TIGER = "/assets/videos/dc-hero.mp4";
+const SNOW = "/assets/videos/beerlines2.mp4";
 
-/* Put in /public/primal/ (or change paths):
-   tiger.mp4  - tiger walking toward the camera (scene 1, starts paused on its first frame)
-   snow.mp4   - tiger walking in snow (scene 2)
-   tiger.jpg / snow.jpg (optional posters), face.jpg, necklace.jpg,
-   icon-1.jpg, icon-2.jpg, jewel-1.jpg .. jewel-3.jpg                                   */
-const TIGER = "/assets/videos/cheetah1.mp4";
-const SNOW = "/assets/videos/cheetah2.mp4";
-
-const START_MS = 3000; // title sits whole, video paused, then video plays + word splits
+const START_MS = 3000; 
 const SNOW_AT = START_MS + 9000; // crossfade to the snow scene
 const LOOP_AT = SNOW_AT + 8000; // restart the sequence
 
-const JEWELS = [
-  ["Ocean Heart", "A dazzling sapphire ring that echoes deep waters."],
-  ["Sapphire Tide", "Layered stones that ripple with every movement."],
-  ["Crystal Drop", "Clear cut crystal drops designed to catch the light."],
-];
+
 
 function useInView(threshold = 0.5) {
   const ref = useRef(null);
@@ -80,16 +71,16 @@ export default function Matrix() {
         preload="auto"
       />
       {/* The title: whole for 3s, then splits apart */}
-      <h1 className="mx-word" aria-label="Matrix">
+      <h1 className="mx-word" aria-label="Malawi">
         <span className="half l" aria-hidden="true">
-          {"MAT".split("").map((c, i) => (
+          {"MAL".split("").map((c, i) => (
             <b key={i} style={{ "--i": i }}>
               {c}
             </b>
           ))}
         </span>
         <span className="half r" aria-hidden="true">
-          {"RIX".split("").map((c, i) => (
+          {"AWI".split("").map((c, i) => (
             <b key={i} style={{ "--i": i + 3 }}>
               {c}
             </b>
@@ -99,17 +90,18 @@ export default function Matrix() {
 
       {/* Scene 1 copy */}
       <div className="mx-copy">
-        <h3>Unleash your inner beast.</h3>
+        <h3 style={{ fontSize: "1.5rem", marginBottom: "1rem", color: "#fff" }}>Company Address</h3>
         <p>
-          Discover elegance and resilience with our exquisite jewelry
-          collection, designed to inspire and shine.
+         6 JOACHIM CHISSANO, SUNNYSIDE
+P.O.BOX 2053 BLANTYRE
+MALAWI
+        </p>
+         <p>
+        info@adsmalawi.com
         </p>
       </div>
 
-      <div className="mx-cards">
-        <img src="/primal/face.jpg" alt="" />
-        <img src="/primal/necklace.jpg" alt="" />
-      </div>
+     
 
       <button className="mx-explore" aria-label="Explore">
         <span>Explore</span>
@@ -117,26 +109,14 @@ export default function Matrix() {
 
       {/* Scene 2 */}
       <div className="mx-s2">
-        <h2>Unleash yourself</h2>
-        <div className="mx-jewels">
-          {JEWELS.map(([t, d], i) => (
-            <article key={t} style={{ "--i": i }}>
-              <img src={`/primal/jewel-${i + 1}.jpg`} alt="" />
-              <i>+</i>
-              <h4>{t}</h4>
-              <p>{d}</p>
-            </article>
-          ))}
-        </div>
+        <h2 style={{ fontSize: "3.5rem", marginBottom: "1rem", color: "#fff" }}>
+          AFRICA SALES AND DISTRIBUTORS
+        </h2>
+       
       </div>
 
       <div className="mx-circ">
-        <button aria-label="Ring">
-          <img src="/primal/icon-1.jpg" alt="" />
-        </button>
-        <button aria-label="Gem">
-          <img src="/primal/icon-2.jpg" alt="" />
-        </button>
+       
       </div>
     </section>
   );
@@ -183,7 +163,7 @@ const css = `
 .mx-cards img+img{margin-top:2.6vh}
 .mx[data-p="1"] .mx-cards{opacity:1;transform:none}
 
-.mx-explore{position:absolute;z-index:6;left:50%;bottom:6vh;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:500 8px Jost,sans-serif;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;transition:opacity .8s}
+.mx-explore{position:absolute;z-index:6;left:50%;bottom:3vh;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:500 8px Jost,sans-serif;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;transition:opacity .8s}
 .mx-explore::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid rgba(255,255,255,.7);animation:mxp 2.4s ease-out infinite}
 @keyframes mxp{from{transform:scale(.85);opacity:1}to{transform:scale(1.25);opacity:0}}
 .mx[data-p="2"] .mx-explore{opacity:0;pointer-events:none}
